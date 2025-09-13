@@ -1,0 +1,6 @@
+playlist_genre,playlist_name,danceability,energy,key,loudness,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms,Cluster
+pop,Top Hits,0.812,0.732,5,-5.12,0.06,0.12,0.0,0.09,0.8,120.0,210000,2
+rock,Classic Rock,0.55,0.82,0,-4.52,0.045,0.05,0.0,0.11,0.7,135.0,240000,0
+jazz,Jazz Vibes,0.6,0.45,2,-10.3,0.04,0.85,0.0,0.12,0.65,95.0,300000,3
+hiphop,Rap Caviar,0.9,0.95,7,-3.2,0.08,0.03,0.0,0.2,0.9,140.0,180000,4
+classical,Peaceful Piano,0.3,0.1,1,-20.0,0.03,0.98,0.0,0.1,0.5,70.0,240000,1
